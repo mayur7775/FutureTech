@@ -1,0 +1,61 @@
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+.home-bg {
+  background: linear-gradient(to right, #141e30, #243b55);
+  color: white;
+  min-height: 100vh;
+}
+
+.auth-bg {
+  background: linear-gradient(to right, #ff512f, #dd2476);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navbar {
+  background: rgba(0,0,0,0.6);
+}
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.service-card {
+  border-radius: 15px;
+  color: white;
+  transition: 0.4s;
+}
+
+.service-card i {
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+
+.service-card:hover {
+  transform: scale(1.08);
+}
+
+.online-card {
+  background: linear-gradient(45deg, #2193b0, #6dd5ed);
+}
+
+.cleaning-card {
+  background: linear-gradient(45deg, #56ab2f, #a8e063);
+}
+
+.delivery-card {
+  background: linear-gradient(45deg, #f7971e, #ffd200);
+}
+
+.auth-box {
+  background: white;
+  padding: 30px;
+  width: 320px;
+  border-radius: 12px;
+}
